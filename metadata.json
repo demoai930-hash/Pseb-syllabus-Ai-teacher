@@ -1,0 +1,6 @@
+{
+  "name": "PSEB Smart Study AI",
+  "description": "Multilingual AI study companion for Punjab School Education Board (PSEB) Class 1 to 12 students in Punjabi, Hindi, and English. Developed & Founded by Somesh Agnihotri.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
